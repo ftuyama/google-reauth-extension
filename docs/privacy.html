@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Google Re-auth Helper</title>
+    <meta name="description" content="Privacy policy for Google Re-auth Helper browser extension." />
+    <link rel="canonical" href="https://ftuyama.github.io/google-reauth-extension/privacy.html" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      .legal { max-width: 720px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+      .legal h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+      .legal h2 { font-size: 1.15rem; margin: 2rem 0 0.75rem; }
+      .legal p, .legal li { color: var(--text-muted, #5f6368); line-height: 1.7; }
+      .legal ul { padding-left: 1.25rem; }
+      .legal a { color: #1a73e8; }
+      .legal .updated { font-size: 0.9rem; margin-bottom: 2rem; }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <main class="legal">
+        <p><a href="index.html">&larr; Back to home</a></p>
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: August 8, 2026</p>
+
+        <p>
+          Google Re-auth Helper ("the extension") is a browser extension that automates
+          Google's daily "Verify it's you" re-authentication flow on
+          <code>accounts.google.com</code>.
+        </p>
+
+        <h2>Data we collect</h2>
+        <p>The extension stores one piece of user-provided data:</p>
+        <ul>
+          <li><strong>Google account password</strong> — entered once by you in the extension popup.</li>
+        </ul>
+
+        <h2>How data is used</h2>
+        <p>
+          Your password is used only to fill and submit the Google sign-in form when you
+          encounter a re-authentication page. It is never used for any other purpose.
+        </p>
+
+        <h2>Where data is stored</h2>
+        <p>
+          Your password is stored locally on your device using the browser's extension storage
+          API (<code>chrome.storage.local</code>). It is not sent to any server, third party,
+          or the extension developer.
+        </p>
+
+        <h2>Data sharing</h2>
+        <p>
+          We do not collect, transmit, sell, or share your data with anyone. The extension
+          has no analytics, telemetry, or remote backend.
+        </p>
+
+        <h2>Permissions</h2>
+        <ul>
+          <li><strong>storage</strong> — save your password locally on your device.</li>
+          <li><strong>scripting / activeTab</strong> — interact with the Google sign-in page.</li>
+          <li><strong>host_permissions (accounts.google.com)</strong> — run only on Google's sign-in pages.</li>
+        </ul>
+
+        <h2>Data deletion</h2>
+        <p>
+          You can remove your saved password at any time by clearing extension data in your
+          browser settings, or by uninstalling the extension.
+        </p>
+
+        <h2>Limitations</h2>
+        <p>
+          This extension does not support two-factor authentication, SMS codes, security keys,
+          or "Tap Yes on your phone" prompts.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          Questions or concerns:
+          <a href="https://github.com/ftuyama/google-reauth-extension/issues">open an issue on GitHub</a>.
+        </p>
+      </main>
+    </div>
+  </body>
+</html>

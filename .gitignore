@@ -17,3 +17,5 @@ secrets.json
 # Editor
 .vscode/
 .idea/
+
+store-assets/
