@@ -33,6 +33,9 @@
     />
 
     <meta name="theme-color" content="#1a73e8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
 
@@ -55,57 +58,138 @@
     </script>
   </head>
   <body>
+    <div class="backdrop" aria-hidden="true">
+      <div class="blob blob-a"></div>
+      <div class="blob blob-b"></div>
+      <div class="grid-lines"></div>
+    </div>
+
     <div class="page">
       <header class="header">
         <a class="brand" href="#" aria-label="Google Re-auth Helper home">
-          <img class="brand-icon" src="favicon.svg" alt="" width="28" height="28" />
-          <span class="brand-name">Google Re-auth Helper</span>
+          <img class="brand-icon" src="favicon.svg" alt="" width="32" height="32" />
+          <span class="brand-copy">
+            <span class="brand-name">Google Re-auth Helper</span>
+            <span class="brand-tag">Browser extension</span>
+          </span>
         </a>
         <nav class="nav" aria-label="Site">
-          <a href="https://github.com/ftuyama/google-reauth-extension" rel="noopener noreferrer">GitHub</a>
+          <a class="nav-link" href="https://github.com/ftuyama/google-reauth-extension" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.178 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.342-3.369-1.342-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.021C22 6.484 17.522 2 12 2z"/></svg>
+            GitHub
+          </a>
         </nav>
       </header>
 
-      <main class="hero">
-        <p class="eyebrow">Brave &amp; Chromium extension</p>
-        <h1>Skip Google's daily<br /><span class="accent">"Verify it's you"</span> prompt</h1>
-        <p class="lead">
-          Save your Google password once. The extension fills and submits it automatically every
-          time Google asks you to re-authenticate — no clicks, no interruptions.
-        </p>
+      <main class="main">
+        <section class="hero">
+          <div class="hero-copy">
+            <div class="badges">
+              <span class="badge badge-blue">Brave</span>
+              <span class="badge badge-blue">Chromium</span>
+              <span class="badge badge-green">Free &amp; open source</span>
+            </div>
 
-        <ul class="features" aria-label="Key features">
-          <li>
-            <strong>One-time setup</strong>
-            <span>Save password via the toolbar popup</span>
-          </li>
-          <li>
-            <strong>Fully automatic</strong>
-            <span>Next → password → sign in</span>
-          </li>
-          <li>
-            <strong>Local only</strong>
-            <span>Stored on your machine, never sent anywhere</span>
-          </li>
-        </ul>
+            <h1>
+              Skip Google's daily
+              <span class="headline-accent">"Verify it's you"</span>
+              prompt
+            </h1>
 
-        <div class="actions">
-          <a
-            class="btn btn-primary"
-            href="https://github.com/ftuyama/google-reauth-extension#install-unpacked"
-            rel="noopener noreferrer"
-          >
-            Install from GitHub
-          </a>
-          <span class="note">Unpacked · Developer mode · Free</span>
-        </div>
+            <p class="lead">
+              Save your Google password once. The extension fills and submits it automatically
+              every time Google asks you to re-authenticate.
+            </p>
+
+            <ul class="features" aria-label="Key features">
+              <li>
+                <span class="feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 2a5 5 0 00-5 5v2H6a2 2 0 00-2 2v9a2 2 0 002 2h12a2 2 0 002-2v-9a2 2 0 00-2-2h-1V7a5 5 0 00-5-5zm-3 7V7a3 3 0 116 0v2H9z"/></svg>
+                </span>
+                <div>
+                  <strong>One-time setup</strong>
+                  <span>Save via the toolbar popup</span>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M13 2.05v2.02c3.95.49 7 3.85 7 7.93 0 3.31-2.69 6-6 6v2c4.42 0 8-3.58 8-8 0-5.18-3.95-9.45-9-9.95zM12 19c-3.87 0-7-3.13-7-7 0-3.33 2.76-6.08 6.35-6.72L12 6.05v2.02c-2.23.37-4 2.25-4 4.68 0 2.48 2.02 4.5 4.5 4.5V19z"/></svg>
+                </span>
+                <div>
+                  <strong>Fully automatic</strong>
+                  <span>Next → password → sign in</span>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+                </span>
+                <div>
+                  <strong>Local only</strong>
+                  <span>Never leaves your machine</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="actions">
+              <a
+                class="btn btn-primary"
+                href="https://github.com/ftuyama/google-reauth-extension#install-unpacked"
+                rel="noopener noreferrer"
+              >
+                Install from GitHub
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+              </a>
+              <span class="note">Unpacked · Developer mode</span>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <div class="browser">
+              <div class="browser-bar">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+                <span class="browser-url">accounts.google.com</span>
+                <span class="ext-pin">
+                  <img src="favicon.svg" alt="" width="14" height="14" />
+                </span>
+              </div>
+              <div class="browser-body">
+                <div class="auth-card">
+                  <div class="auth-logo">G</div>
+                  <p class="auth-title">Verify it's you</p>
+                  <p class="auth-sub">Sign in to continue to Google</p>
+                  <div class="auth-field filled">
+                    <span class="auth-label">Password</span>
+                    <span class="auth-dots">••••••••••</span>
+                  </div>
+                  <div class="auth-btn">Next</div>
+                </div>
+                <div class="flow-steps">
+                  <span class="flow-step done">Account</span>
+                  <span class="flow-arrow">→</span>
+                  <span class="flow-step active">Password</span>
+                  <span class="flow-arrow">→</span>
+                  <span class="flow-step">Done</span>
+                </div>
+              </div>
+            </div>
+            <div class="status-chip">
+              <span class="pulse"></span>
+              Automating re-auth
+            </div>
+          </div>
+        </section>
       </main>
 
       <footer class="footer">
         <p>
-          Runs only on <code>accounts.google.com</code>. Does not support 2FA, SMS, or security keys.
+          Runs only on <code>accounts.google.com</code>
+          <span class="sep">·</span>
+          No 2FA, SMS, or security keys
         </p>
-        <p class="copy">&copy; Google Re-auth Helper · Open source</p>
+        <p class="copy">&copy; Google Re-auth Helper</p>
       </footer>
     </div>
   </body>
