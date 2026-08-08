@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Google Re-auth Helper">
+  <rect width="128" height="128" rx="24" fill="#1a73e8"/>
+  <path fill="#fff" d="M64 28c-12.2 0-22.4 8.6-24.8 20.1h49.6C86.4 36.6 76.2 28 64 28zm-28 32c0-4.2.8-8.2 2.2-11.9h51.6c1.4 3.7 2.2 7.7 2.2 11.9 0 4.2-.8 8.2-2.2 11.9H38.2C36.8 68.2 36 64.2 36 60zm28 32c12.2 0 22.4-8.6 24.8-20.1H38.2C40.6 83.4 50.8 92 64 92z"/>
+  <path fill="#fff" opacity=".9" d="M88 64h8v8h-8v-8zm-56 0h8v8h-8v-8z"/>
+</svg>

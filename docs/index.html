@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Google Re-auth Helper — Automatic daily Google sign-in for Brave &amp; Chromium</title>
+    <meta
+      name="description"
+      content="Save your Google password once. Google Re-auth Helper automatically clicks through Google's daily Verify it's you re-auth on accounts.google.com — local storage only, Brave &amp; Chromium."
+    />
+    <meta name="keywords" content="Google re-auth, Chrome extension, Brave extension, accounts.google.com, automatic sign-in, verify it's you" />
+    <meta name="author" content="Google Re-auth Helper" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://ftuyama.github.io/google-reauth-extension/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Google Re-auth Helper" />
+    <meta property="og:title" content="Google Re-auth Helper — Automatic daily Google sign-in" />
+    <meta
+      property="og:description"
+      content="Save your Google password once. Fully automatic re-auth on Google's daily Verify it's you page. Local storage only."
+    />
+    <meta property="og:url" content="https://ftuyama.github.io/google-reauth-extension/" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Google Re-auth Helper — Automatic daily Google sign-in" />
+    <meta
+      name="twitter:description"
+      content="Save your Google password once. Fully automatic re-auth on Google's daily Verify it's you page."
+    />
+
+    <meta name="theme-color" content="#1a73e8" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Google Re-auth Helper",
+        "applicationCategory": "BrowserApplication",
+        "operatingSystem": "Brave, Chromium, Chrome",
+        "description": "Automatically clicks through Google's daily Verify it's you re-auth page. Save your password once locally, then sign-in is fully automatic.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "url": "https://ftuyama.github.io/google-reauth-extension/",
+        "downloadUrl": "https://github.com/ftuyama/google-reauth-extension"
+      }
+    </script>
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <a class="brand" href="#" aria-label="Google Re-auth Helper home">
+          <img class="brand-icon" src="favicon.svg" alt="" width="28" height="28" />
+          <span class="brand-name">Google Re-auth Helper</span>
+        </a>
+        <nav class="nav" aria-label="Site">
+          <a href="https://github.com/ftuyama/google-reauth-extension" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </header>
+
+      <main class="hero">
+        <p class="eyebrow">Brave &amp; Chromium extension</p>
+        <h1>Skip Google's daily<br /><span class="accent">"Verify it's you"</span> prompt</h1>
+        <p class="lead">
+          Save your Google password once. The extension fills and submits it automatically every
+          time Google asks you to re-authenticate — no clicks, no interruptions.
+        </p>
+
+        <ul class="features" aria-label="Key features">
+          <li>
+            <strong>One-time setup</strong>
+            <span>Save password via the toolbar popup</span>
+          </li>
+          <li>
+            <strong>Fully automatic</strong>
+            <span>Next → password → sign in</span>
+          </li>
+          <li>
+            <strong>Local only</strong>
+            <span>Stored on your machine, never sent anywhere</span>
+          </li>
+        </ul>
+
+        <div class="actions">
+          <a
+            class="btn btn-primary"
+            href="https://github.com/ftuyama/google-reauth-extension#install-unpacked"
+            rel="noopener noreferrer"
+          >
+            Install from GitHub
+          </a>
+          <span class="note">Unpacked · Developer mode · Free</span>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <p>
+          Runs only on <code>accounts.google.com</code>. Does not support 2FA, SMS, or security keys.
+        </p>
+        <p class="copy">&copy; Google Re-auth Helper · Open source</p>
+      </footer>
+    </div>
+  </body>
+</html>

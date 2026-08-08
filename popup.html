@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Google Re-auth Helper</title>
+    <link rel="stylesheet" href="styles/popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Google Re-auth</h1>
+      <p class="hint">
+        One-time setup for fully automatic re-auth on
+        <strong id="account">the account on this page</strong>.
+      </p>
+      <label class="field-label" for="password">Google password</label>
+      <input id="password" type="password" autocomplete="off" placeholder="Save once" />
+      <button id="save" type="button">Save password</button>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
