@@ -13,11 +13,12 @@
   const ACTION_DEBOUNCE_MS = 300;
   const STORAGE_KEY = 'savedPasswords';
   const EMAIL_RE = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
-  const BUTTON_LABELS = ['next', 'continue', 'sign in'];
+  const BUTTON_LABELS = ['next', 'continue', 'sign in', 'try again'];
   const REAUTH_URL_HINTS = [
     '/signin/confirmidentifier',
     '/signin/challenge/pwd',
     '/v3/signin/challenge/pwd',
+    '/signin/info/sessionexpired',
     '/signin/challenge',
     'challenge/pwd',
     'challenge/pk',
@@ -28,6 +29,8 @@
     'enter your password',
     'enter password',
     'welcome',
+    'not signed in',
+    'session ended because there was no activity',
   ];
   const SESSION_EMAIL_KEY = 'googleReauthHelperEmail';
   const PASSWORD_SELECTORS = [
