@@ -151,6 +151,12 @@ body {
   letter-spacing: 0.01em;
 }
 
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
 .nav-link {
   display: inline-flex;
   align-items: center;
@@ -165,6 +171,19 @@ body {
   color: var(--text);
   text-decoration: none;
   transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.nav-link-cta {
+  color: #fff;
+  border-color: transparent;
+  background: linear-gradient(135deg, var(--blue) 0%, #4285f4 100%);
+  box-shadow: 0 4px 14px rgba(26, 115, 232, 0.3);
+}
+
+.nav-link-cta:hover {
+  border-color: transparent;
+  background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 100%);
+  box-shadow: 0 6px 20px rgba(26, 115, 232, 0.35);
 }
 
 .nav-link:hover {
@@ -334,6 +353,19 @@ body {
 .btn-primary:hover {
   background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 100%);
   box-shadow: 0 6px 20px rgba(26, 115, 232, 0.4);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  color: var(--text);
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-secondary:hover {
+  border-color: rgba(26, 115, 232, 0.25);
+  box-shadow: var(--shadow-md);
   transform: translateY(-1px);
 }
 
@@ -621,6 +653,10 @@ body {
   }
 
   .brand-tag {
+    display: none;
+  }
+
+  .nav-link:not(.nav-link-cta) {
     display: none;
   }
 

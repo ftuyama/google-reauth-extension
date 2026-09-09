@@ -4,6 +4,10 @@ Automatically clicks through Google's daily **"Verify it's you"** re-auth page.
 
 Browsers do not let extensions read saved passwords silently. This extension stores your Google password **once** locally, then fills and submits it automatically every time.
 
+## Install (Chrome Web Store)
+
+[**Add to Chrome / Brave**](https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj)
+
 ## Install (unpacked)
 
 1. Open `brave://extensions`
