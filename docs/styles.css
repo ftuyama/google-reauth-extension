@@ -25,9 +25,9 @@
 
 html,
 body {
-  height: 100%;
   margin: 0;
-  overflow: hidden;
+  /* Localized copy can be taller than the viewport; never clip it. */
+  overflow-x: hidden;
 }
 
 body {
@@ -98,9 +98,6 @@ body {
   grid-template-rows: auto 1fr auto;
   min-height: 100vh;
   min-height: 100dvh;
-  max-height: 100vh;
-  max-height: 100dvh;
-  overflow: hidden;
 }
 
 /* Header */
@@ -729,5 +726,125 @@ body {
   .flow-steps {
     margin-top: 12px;
     padding-top: 10px;
+  }
+}
+
+/* Language switcher */
+
+.header {
+  position: relative;
+  z-index: 10;
+}
+
+.lang-menu {
+  position: relative;
+}
+
+.lang-summary {
+  list-style: none;
+  cursor: pointer;
+  user-select: none;
+}
+
+.lang-summary::-webkit-details-marker {
+  display: none;
+}
+
+.lang-chevron {
+  width: 14px;
+  height: 14px;
+  opacity: 0.6;
+  transition: transform 0.15s ease;
+}
+
+.lang-menu[open] .lang-chevron {
+  transform: rotate(180deg);
+}
+
+.lang-menu[open] .lang-summary {
+  border-color: rgba(26, 115, 232, 0.25);
+  box-shadow: var(--shadow-md);
+}
+
+.lang-list {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 50;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  padding: 6px;
+  width: 320px;
+  max-height: min(80vh, 460px);
+  overflow-y: auto;
+  list-style: none;
+  background: var(--surface-solid);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+}
+
+.lang-list a {
+  display: block;
+  padding: 7px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.lang-list a:hover {
+  background: var(--blue-soft);
+}
+
+.lang-list a[aria-current="true"] {
+  color: var(--blue-dark);
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  /* The base header rule hides non-CTA pills; the language picker must stay reachable. */
+  .brand-name {
+    display: none;
+  }
+  .nav {
+    gap: 8px;
+  }
+
+  .lang-menu .lang-summary {
+    display: inline-flex;
+    padding: 8px 10px;
+  }
+
+  .nav-link-cta {
+    padding: 8px 12px;
+    white-space: nowrap;
+  }
+
+  .lang-list {
+    left: 0;
+    right: auto;
+    grid-template-columns: 1fr;
+    width: 200px;
+    max-height: min(70vh, 520px);
+  }
+}
+
+@media (max-width: 400px) {
+  /* Below ~360px the header pills exceed the viewport; trim their chrome to keep one line. */
+  .header {
+    gap: 8px;
+  }
+
+  .nav-link-cta {
+    padding: 8px 10px;
+  }
+
+  .nav-link-cta .icon,
+  .lang-chevron {
+    display: none;
   }
 }

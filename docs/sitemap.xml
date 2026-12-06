@@ -1,8 +1,318 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ftuyama.github.io/google-reauth-extension/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/google-reauth-extension/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/google-reauth-extension/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/google-reauth-extension/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/google-reauth-extension/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/google-reauth-extension/it/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ftuyama.github.io/google-reauth-extension/nl/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/google-reauth-extension/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ftuyama.github.io/google-reauth-extension/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/google-reauth-extension/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ftuyama.github.io/google-reauth-extension/ru/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ftuyama.github.io/google-reauth-extension/hi/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ftuyama.github.io/google-reauth-extension/tr/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ftuyama.github.io/google-reauth-extension/pl/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ftuyama.github.io/google-reauth-extension/id/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/google-reauth-extension/" />
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/google-reauth-extension/pt-br/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/google-reauth-extension/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/google-reauth-extension/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/google-reauth-extension/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/google-reauth-extension/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/google-reauth-extension/it/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ftuyama.github.io/google-reauth-extension/nl/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/google-reauth-extension/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ftuyama.github.io/google-reauth-extension/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/google-reauth-extension/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ftuyama.github.io/google-reauth-extension/ru/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ftuyama.github.io/google-reauth-extension/hi/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ftuyama.github.io/google-reauth-extension/tr/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ftuyama.github.io/google-reauth-extension/pl/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ftuyama.github.io/google-reauth-extension/id/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/google-reauth-extension/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/google-reauth-extension/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/google-reauth-extension/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/google-reauth-extension/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/google-reauth-extension/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/google-reauth-extension/it/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ftuyama.github.io/google-reauth-extension/nl/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/google-reauth-extension/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ftuyama.github.io/google-reauth-extension/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/google-reauth-extension/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ftuyama.github.io/google-reauth-extension/ru/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ftuyama.github.io/google-reauth-extension/hi/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ftuyama.github.io/google-reauth-extension/tr/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ftuyama.github.io/google-reauth-extension/pl/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ftuyama.github.io/google-reauth-extension/id/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/google-reauth-extension/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/google-reauth-extension/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/google-reauth-extension/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/google-reauth-extension/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/google-reauth-extension/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/google-reauth-extension/it/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ftuyama.github.io/google-reauth-extension/nl/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/google-reauth-extension/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ftuyama.github.io/google-reauth-extension/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/google-reauth-extension/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ftuyama.github.io/google-reauth-extension/ru/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ftuyama.github.io/google-reauth-extension/hi/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ftuyama.github.io/google-reauth-extension/tr/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ftuyama.github.io/google-reauth-extension/pl/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ftuyama.github.io/google-reauth-extension/id/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/google-reauth-extension/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/google-reauth-extension/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/google-reauth-extension/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/google-reauth-extension/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/google-reauth-extension/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/google-reauth-extension/it/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ftuyama.github.io/google-reauth-extension/nl/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/google-reauth-extension/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ftuyama.github.io/google-reauth-extension/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/google-reauth-extension/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ftuyama.github.io/google-reauth-extension/ru/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ftuyama.github.io/google-reauth-extension/hi/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ftuyama.github.io/google-reauth-extension/tr/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ftuyama.github.io/google-reauth-extension/pl/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ftuyama.github.io/google-reauth-extension/id/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/google-reauth-extension/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/google-reauth-extension/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/google-reauth-extension/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/google-reauth-extension/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/google-reauth-extension/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/google-reauth-extension/it/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ftuyama.github.io/google-reauth-extension/nl/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/google-reauth-extension/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ftuyama.github.io/google-reauth-extension/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/google-reauth-extension/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ftuyama.github.io/google-reauth-extension/ru/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ftuyama.github.io/google-reauth-extension/hi/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ftuyama.github.io/google-reauth-extension/tr/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ftuyama.github.io/google-reauth-extension/pl/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ftuyama.github.io/google-reauth-extension/id/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/google-reauth-extension/nl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/google-reauth-extension/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/google-reauth-extension/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/google-reauth-extension/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/google-reauth-extension/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/google-reauth-extension/it/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ftuyama.github.io/google-reauth-extension/nl/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/google-reauth-extension/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ftuyama.github.io/google-reauth-extension/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/google-reauth-extension/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ftuyama.github.io/google-reauth-extension/ru/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ftuyama.github.io/google-reauth-extension/hi/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ftuyama.github.io/google-reauth-extension/tr/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ftuyama.github.io/google-reauth-extension/pl/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ftuyama.github.io/google-reauth-extension/id/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/google-reauth-extension/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/google-reauth-extension/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/google-reauth-extension/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/google-reauth-extension/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/google-reauth-extension/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/google-reauth-extension/it/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ftuyama.github.io/google-reauth-extension/nl/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/google-reauth-extension/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ftuyama.github.io/google-reauth-extension/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/google-reauth-extension/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ftuyama.github.io/google-reauth-extension/ru/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ftuyama.github.io/google-reauth-extension/hi/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ftuyama.github.io/google-reauth-extension/tr/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ftuyama.github.io/google-reauth-extension/pl/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ftuyama.github.io/google-reauth-extension/id/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/google-reauth-extension/ko/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/google-reauth-extension/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/google-reauth-extension/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/google-reauth-extension/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/google-reauth-extension/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/google-reauth-extension/it/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ftuyama.github.io/google-reauth-extension/nl/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/google-reauth-extension/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ftuyama.github.io/google-reauth-extension/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/google-reauth-extension/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ftuyama.github.io/google-reauth-extension/ru/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ftuyama.github.io/google-reauth-extension/hi/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ftuyama.github.io/google-reauth-extension/tr/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ftuyama.github.io/google-reauth-extension/pl/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ftuyama.github.io/google-reauth-extension/id/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/google-reauth-extension/zh-cn/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/google-reauth-extension/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/google-reauth-extension/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/google-reauth-extension/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/google-reauth-extension/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/google-reauth-extension/it/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ftuyama.github.io/google-reauth-extension/nl/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/google-reauth-extension/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ftuyama.github.io/google-reauth-extension/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/google-reauth-extension/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ftuyama.github.io/google-reauth-extension/ru/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ftuyama.github.io/google-reauth-extension/hi/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ftuyama.github.io/google-reauth-extension/tr/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ftuyama.github.io/google-reauth-extension/pl/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ftuyama.github.io/google-reauth-extension/id/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/google-reauth-extension/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/google-reauth-extension/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/google-reauth-extension/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/google-reauth-extension/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/google-reauth-extension/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/google-reauth-extension/it/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ftuyama.github.io/google-reauth-extension/nl/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/google-reauth-extension/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ftuyama.github.io/google-reauth-extension/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/google-reauth-extension/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ftuyama.github.io/google-reauth-extension/ru/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ftuyama.github.io/google-reauth-extension/hi/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ftuyama.github.io/google-reauth-extension/tr/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ftuyama.github.io/google-reauth-extension/pl/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ftuyama.github.io/google-reauth-extension/id/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/google-reauth-extension/hi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/google-reauth-extension/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/google-reauth-extension/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/google-reauth-extension/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/google-reauth-extension/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/google-reauth-extension/it/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ftuyama.github.io/google-reauth-extension/nl/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/google-reauth-extension/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ftuyama.github.io/google-reauth-extension/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/google-reauth-extension/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ftuyama.github.io/google-reauth-extension/ru/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ftuyama.github.io/google-reauth-extension/hi/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ftuyama.github.io/google-reauth-extension/tr/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ftuyama.github.io/google-reauth-extension/pl/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ftuyama.github.io/google-reauth-extension/id/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/google-reauth-extension/tr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/google-reauth-extension/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/google-reauth-extension/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/google-reauth-extension/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/google-reauth-extension/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/google-reauth-extension/it/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ftuyama.github.io/google-reauth-extension/nl/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/google-reauth-extension/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ftuyama.github.io/google-reauth-extension/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/google-reauth-extension/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ftuyama.github.io/google-reauth-extension/ru/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ftuyama.github.io/google-reauth-extension/hi/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ftuyama.github.io/google-reauth-extension/tr/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ftuyama.github.io/google-reauth-extension/pl/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ftuyama.github.io/google-reauth-extension/id/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/google-reauth-extension/pl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/google-reauth-extension/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/google-reauth-extension/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/google-reauth-extension/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/google-reauth-extension/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/google-reauth-extension/it/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ftuyama.github.io/google-reauth-extension/nl/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/google-reauth-extension/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ftuyama.github.io/google-reauth-extension/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/google-reauth-extension/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ftuyama.github.io/google-reauth-extension/ru/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ftuyama.github.io/google-reauth-extension/hi/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ftuyama.github.io/google-reauth-extension/tr/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ftuyama.github.io/google-reauth-extension/pl/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ftuyama.github.io/google-reauth-extension/id/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://ftuyama.github.io/google-reauth-extension/id/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ftuyama.github.io/google-reauth-extension/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ftuyama.github.io/google-reauth-extension/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ftuyama.github.io/google-reauth-extension/fr/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://ftuyama.github.io/google-reauth-extension/de/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://ftuyama.github.io/google-reauth-extension/it/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://ftuyama.github.io/google-reauth-extension/nl/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://ftuyama.github.io/google-reauth-extension/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://ftuyama.github.io/google-reauth-extension/ko/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://ftuyama.github.io/google-reauth-extension/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ftuyama.github.io/google-reauth-extension/ru/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://ftuyama.github.io/google-reauth-extension/hi/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ftuyama.github.io/google-reauth-extension/tr/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://ftuyama.github.io/google-reauth-extension/pl/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://ftuyama.github.io/google-reauth-extension/id/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ftuyama.github.io/google-reauth-extension/" />
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
 </urlset>

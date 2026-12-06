@@ -47,3 +47,17 @@ After that, re-auth is **fully automatic** — no clicks needed on future sign-i
 ## Not supported
 
 - 2FA / SMS / security key / "Tap Yes on your phone"
+
+## Landing page translations
+
+`docs/` is the GitHub Pages site. The English page is `docs/index.html`; the other 14 locales are generated:
+
+```sh
+node scripts/i18n/build.mjs
+```
+
+- Copy per language: `scripts/i18n/translations.mjs`
+- Language list, slugs, URLs: `LANGS` in the same file
+- Output: `docs/<slug>/index.html` plus `docs/sitemap.xml` with the `hreflang` alternates
+
+Re-run the script after changing translations, and add the matching `hreflang` link (or the new language) to `docs/index.html`, which is hand-written.
