@@ -161,6 +161,7 @@ ${jsonLd}
     </div>
 
     <div class="page">
+      <div class="screen">
       <header class="header">
         <a class="brand" href="${home}" aria-label="Google Re-auth Helper — ${t.brandTag}">
           <img class="brand-icon" src="${asset}favicon.svg" alt="" width="32" height="32" />
@@ -275,6 +276,7 @@ ${languageMenu(lang, t)}
           </div>
         </section>
       </main>
+      </div>
 
       <section class="info" aria-labelledby="how-title">
         <div class="info-inner">
