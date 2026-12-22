@@ -24,7 +24,7 @@
 </p>
 
 <p>
-  <img src="docs/readme-hero.png" alt="The Google Re-auth Helper landing page: skip the Verify it's you prompt" width="880" />
+  <img src="docs/readme-hero.webp" alt="The Google Re-auth Helper landing page: skip the Verify it's you prompt" width="880" />
   <br />
   <sub><i>One password save. Then the prompt closes itself.</i></sub>
 </p>

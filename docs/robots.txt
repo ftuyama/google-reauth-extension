@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://ftuyama.github.io/google-reauth-extension/sitemap.xml
+
+# LLM-readable summary: https://ftuyama.github.io/google-reauth-extension/llms.txt

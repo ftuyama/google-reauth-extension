@@ -1,0 +1,24 @@
+# Google Re-auth Helper
+
+> A free, open-source browser extension that automates Google's daily "Verify it's you" re-authentication page on accounts.google.com.
+
+Save your Google password once in the extension popup. When Google shows its daily re-authentication prompt on accounts.google.com, the extension fills the password and submits it automatically. The password is stored locally in the browser and never sent to external servers.
+
+## How it works
+
+- Install the extension from the Chrome Web Store or load it unpacked from GitHub.
+- Save your Google password once through the toolbar popup; it stays in local storage.
+- The extension runs only on accounts.google.com and automates only the password step.
+- Two-factor authentication, SMS codes and security keys are not bypassed.
+
+## Pages
+
+- [Landing page](https://ftuyama.github.io/google-reauth-extension/): Features, install links and FAQ.
+- [Privacy policy](https://ftuyama.github.io/google-reauth-extension/privacy.html): What data is stored and where.
+- [Chrome Web Store](https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj): Official extension listing.
+- [Source code](https://github.com/ftuyama/google-reauth-extension): Open-source repository.
+- [Author](https://ftuyama.github.io/): Felipe Tuyama.
+
+## Languages
+
+English, Português (Brasil), Español, Français, Deutsch, Italiano, Nederlands, 日本語, 한국어, 简体中文, Русский, हिन्दी, Türkçe, Polski and Bahasa Indonesia — each language has its own landing page linked from the language menu.
