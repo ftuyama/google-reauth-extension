@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Google Re-auth Helper — автоматический ежедневный вход в Google для Brave и Chromium</title>
-    <meta name="description" content="Сохраните пароль Google один раз. Google Re-auth Helper автоматически заполняет ежедневную проверку «Подтвердите, что это вы» на accounts.google.com — только локальное хранилище, Brave и Chromium." />
+    <title>Google Re-auth Helper — автоматический вход в Google</title>
+    <meta name="description" content="Сохраните пароль Google один раз. Re-auth Helper автоматически заполняет ежедневную проверку «Подтвердите, что это вы» на accounts.google.com. Только локально." />
     <meta name="keywords" content="проверка Google, повторная аутентификация Google, расширение Chrome, расширение Brave, accounts.google.com, автоматический вход, подтвердите что это вы" />
     <meta name="author" content="Google Re-auth Helper" />
     <meta name="robots" content="index, follow" />
@@ -33,11 +33,17 @@
     <meta property="og:description" content="Сохраните пароль Google один раз. Полностью автоматическая повторная аутентификация на ежедневной странице «Подтвердите, что это вы». Только локальное хранилище." />
     <meta property="og:url" content="https://ftuyama.github.io/google-reauth-extension/ru/" />
     <meta property="og:locale" content="ru_RU" />
+    <meta property="og:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Google Re-auth Helper — пропустите ежедневную проверку Google «Подтвердите, что это вы»" />
 
     <!-- Twitter -->
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Google Re-auth Helper — автоматический ежедневный вход в Google" />
     <meta name="twitter:description" content="Сохраните пароль Google один раз. Полностью автоматическая повторная аутентификация на ежедневной странице «Подтвердите, что это вы». Только локальное хранилище." />
+    <meta name="twitter:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta name="twitter:image:alt" content="Google Re-auth Helper — пропустите ежедневную проверку Google «Подтвердите, что это вы»" />
 
     <meta name="theme-color" content="#1a73e8" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -49,19 +55,62 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Google Re-auth Helper",
-        "inLanguage": "ru",
-        "applicationCategory": "BrowserApplication",
-        "operatingSystem": "Brave, Chromium, Chrome",
-        "description": "Автоматически заполняет ежедневную страницу повторной аутентификации Google «Подтвердите, что это вы». Сохраните пароль один раз на устройстве — дальше вход проходит полностью автоматически.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "url": "https://ftuyama.github.io/google-reauth-extension/ru/",
-        "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj"
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "Google Re-auth Helper",
+            "inLanguage": "ru",
+            "applicationCategory": "BrowserApplication",
+            "operatingSystem": "Brave, Chromium, Chrome",
+            "description": "Автоматически заполняет ежедневную страницу повторной аутентификации Google «Подтвердите, что это вы». Сохраните пароль один раз на устройстве — дальше вход проходит полностью автоматически.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://ftuyama.github.io/google-reauth-extension/ru/",
+            "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj",
+            "softwareVersion": "1.0.0",
+            "image": "https://ftuyama.github.io/google-reauth-extension/og.png",
+            "isAccessibleForFree": true,
+            "author": {
+              "@type": "Person",
+              "name": "Felipe Tuyama",
+              "url": "https://ftuyama.github.io/"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://ftuyama.github.io/google-reauth-extension/ru/#faq",
+            "inLanguage": "ru",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Мой пароль Google хранится в облаке?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Нет. Он хранится только в локальном хранилище этого браузера на вашем устройстве и никогда не покидает компьютер."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Расширение обходит двухфакторную аутентификацию?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Нет. Аккаунты с 2FA по-прежнему запрашивают второй фактор; расширение автоматизирует только шаг с паролем."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Google Re-auth Helper бесплатен?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Да. Расширение бесплатное и с открытым исходным кодом; код доступен на GitHub."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
   </head>
@@ -210,6 +259,40 @@
           </div>
         </section>
       </main>
+
+      <section class="info" aria-labelledby="how-title">
+        <div class="info-inner">
+          <h2 id="how-title">Как это работает</h2>
+          <ol class="steps">
+            <li>Сохраните пароль Google один раз во всплывающем окне расширения. Он остаётся в локальном хранилище этого браузера.</li>
+            <li>Когда Google показывает ежедневную страницу «Подтвердите, что это вы» на accounts.google.com, расширение заполняет пароль и автоматически отправляет его.</li>
+            <li>Аккаунт открывается без ввода. Расширение работает только на accounts.google.com.</li>
+          </ol>
+
+          <h2 id="privacy-title">Конфиденциальность и безопасность</h2>
+          <ul class="privacy-list">
+            <li>Работает только на accounts.google.com — без доступа к другим сайтам.</li>
+            <li>Хранит пароль локально в этом браузере; ничего не отправляется на внешние серверы.</li>
+            <li>Не обходит двухфакторную аутентификацию, SMS-коды и ключи безопасности — автоматизируется только ввод пароля.</li>
+          </ul>
+
+          <h2 id="faq-title">Частые вопросы</h2>
+          <div class="faq">
+            <div class="faq-item">
+              <h3>Мой пароль Google хранится в облаке?</h3>
+              <p>Нет. Он хранится только в локальном хранилище этого браузера на вашем устройстве и никогда не покидает компьютер.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Расширение обходит двухфакторную аутентификацию?</h3>
+              <p>Нет. Аккаунты с 2FA по-прежнему запрашивают второй фактор; расширение автоматизирует только шаг с паролем.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Google Re-auth Helper бесплатен?</h3>
+              <p>Да. Расширение бесплатное и с открытым исходным кодом; код доступен на GitHub.</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <footer class="footer">
         <p>

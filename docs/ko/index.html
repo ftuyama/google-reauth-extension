@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Google Re-auth Helper — Brave·Chromium용 매일 자동 Google 로그인</title>
-    <meta name="description" content="Google 비밀번호를 한 번만 저장하세요. Google Re-auth Helper가 accounts.google.com의 매일 뜨는 “본인인증” 화면을 자동으로 입력·제출합니다. 데이터는 로컬에만 저장되며 Brave·Chromium을 지원합니다." />
+    <title>Google Re-auth Helper — 자동 Google 로그인</title>
+    <meta name="description" content="Google 비밀번호를 한 번만 저장하세요. Re-auth Helper가 accounts.google.com의 매일 '본인 확인' 페이지를 자동으로 입력·전송합니다. 로컬 저장만 사용." />
     <meta name="keywords" content="Google 본인인증, Google 재인증, Chrome 확장 프로그램, Brave 확장 프로그램, accounts.google.com, 자동 로그인, 본인인증 건너뛰기" />
     <meta name="author" content="Google Re-auth Helper" />
     <meta name="robots" content="index, follow" />
@@ -33,11 +33,17 @@
     <meta property="og:description" content="Google 비밀번호를 한 번만 저장하세요. 매일 뜨는 “본인인증” 페이지의 재인증을 완전 자동화합니다. 로컬 저장만 사용합니다." />
     <meta property="og:url" content="https://ftuyama.github.io/google-reauth-extension/ko/" />
     <meta property="og:locale" content="ko_KR" />
+    <meta property="og:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Google Re-auth Helper — Google의 매일 '본인 확인' 건너뛰기" />
 
     <!-- Twitter -->
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Google Re-auth Helper — 매일 자동 Google 로그인" />
     <meta name="twitter:description" content="Google 비밀번호를 한 번만 저장하세요. 매일 뜨는 “본인인증” 페이지의 재인증을 완전 자동화합니다. 로컬 저장만 사용합니다." />
+    <meta name="twitter:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta name="twitter:image:alt" content="Google Re-auth Helper — Google의 매일 '본인 확인' 건너뛰기" />
 
     <meta name="theme-color" content="#1a73e8" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -49,19 +55,62 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Google Re-auth Helper",
-        "inLanguage": "ko",
-        "applicationCategory": "BrowserApplication",
-        "operatingSystem": "Brave, Chromium, Chrome",
-        "description": "Google의 매일 “본인인증” 재인증 페이지를 자동으로 처리합니다. 비밀번호를 한 번 로컬에 저장하면 이후 로그인은 완전 자동입니다.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "url": "https://ftuyama.github.io/google-reauth-extension/ko/",
-        "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj"
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "Google Re-auth Helper",
+            "inLanguage": "ko",
+            "applicationCategory": "BrowserApplication",
+            "operatingSystem": "Brave, Chromium, Chrome",
+            "description": "Google의 매일 “본인인증” 재인증 페이지를 자동으로 처리합니다. 비밀번호를 한 번 로컬에 저장하면 이후 로그인은 완전 자동입니다.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://ftuyama.github.io/google-reauth-extension/ko/",
+            "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj",
+            "softwareVersion": "1.0.0",
+            "image": "https://ftuyama.github.io/google-reauth-extension/og.png",
+            "isAccessibleForFree": true,
+            "author": {
+              "@type": "Person",
+              "name": "Felipe Tuyama",
+              "url": "https://ftuyama.github.io/"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://ftuyama.github.io/google-reauth-extension/ko/#faq",
+            "inLanguage": "ko",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Google 비밀번호가 클라우드에 저장되나요?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "아니요. 이 기기의 브라우저 로컬 저장소에만 저장되며 기기 밖으로 나가지 않습니다."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "확장 프로그램이 2단계 인증을 우회하나요?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "아니요. 2FA가 설정된 계정은 계속 두 번째 인증 요소를 요구합니다. 확장 프로그램은 비밀번호 단계만 자동화합니다."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Google Re-auth Helper는 무료인가요?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "네. 무료 오픈 소스이며 코드는 GitHub에서 확인할 수 있습니다."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
   </head>
@@ -210,6 +259,40 @@
           </div>
         </section>
       </main>
+
+      <section class="info" aria-labelledby="how-title">
+        <div class="info-inner">
+          <h2 id="how-title">작동 방식</h2>
+          <ol class="steps">
+            <li>확장 프로그램 팝업에서 Google 비밀번호를 한 번 저장하세요. 비밀번호는 이 브라우저의 로컬 저장소에 남습니다.</li>
+            <li>Google이 accounts.google.com에서 매일 '본인 확인' 페이지를 표시하면 확장 프로그램이 비밀번호를 입력하고 자동으로 제출합니다.</li>
+            <li>입력 없이 계정이 열립니다. 확장 프로그램은 accounts.google.com에서만 작동합니다.</li>
+          </ol>
+
+          <h2 id="privacy-title">개인정보 보호 및 안전</h2>
+          <ul class="privacy-list">
+            <li>accounts.google.com에서만 작동하며 다른 사이트에는 접근하지 않습니다.</li>
+            <li>비밀번호를 이 브라우저의 로컬 저장소에 저장하며 외부 서버로 전송하지 않습니다.</li>
+            <li>2단계 인증, SMS 코드, 보안 키를 우회하지 않습니다. 비밀번호 입력 단계만 자동화합니다.</li>
+          </ul>
+
+          <h2 id="faq-title">자주 묻는 질문</h2>
+          <div class="faq">
+            <div class="faq-item">
+              <h3>Google 비밀번호가 클라우드에 저장되나요?</h3>
+              <p>아니요. 이 기기의 브라우저 로컬 저장소에만 저장되며 기기 밖으로 나가지 않습니다.</p>
+            </div>
+            <div class="faq-item">
+              <h3>확장 프로그램이 2단계 인증을 우회하나요?</h3>
+              <p>아니요. 2FA가 설정된 계정은 계속 두 번째 인증 요소를 요구합니다. 확장 프로그램은 비밀번호 단계만 자동화합니다.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Google Re-auth Helper는 무료인가요?</h3>
+              <p>네. 무료 오픈 소스이며 코드는 GitHub에서 확인할 수 있습니다.</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <footer class="footer">
         <p>

@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Google Re-auth Helper — Connexion Google quotidienne automatique pour Brave et Chromium</title>
-    <meta name="description" content="Enregistrez votre mot de passe Google une fois. Google Re-auth Helper remplit automatiquement la vérification quotidienne « Confirmez votre identité » sur accounts.google.com — stockage local uniquement, Brave et Chromium." />
+    <title>Google Re-auth Helper — connexion Google automatique</title>
+    <meta name="description" content="Enregistrez votre mot de passe Google une fois. Re-auth Helper automatise la vérification « Vérifiez que c'est vous » sur accounts.google.com. Stockage local." />
     <meta name="keywords" content="vérification Google, réauthentification Google, extension Chrome, extension Brave, accounts.google.com, connexion automatique, confirmez votre identité" />
     <meta name="author" content="Google Re-auth Helper" />
     <meta name="robots" content="index, follow" />
@@ -33,11 +33,17 @@
     <meta property="og:description" content="Enregistrez votre mot de passe Google une fois. Réauthentification entièrement automatique sur la page quotidienne « Confirmez votre identité ». Stockage local uniquement." />
     <meta property="og:url" content="https://ftuyama.github.io/google-reauth-extension/fr/" />
     <meta property="og:locale" content="fr_FR" />
+    <meta property="og:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Google Re-auth Helper — ignorez la vérification « Vérifiez que c'est vous » de Google" />
 
     <!-- Twitter -->
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Google Re-auth Helper — Connexion Google quotidienne automatique" />
     <meta name="twitter:description" content="Enregistrez votre mot de passe Google une fois. Réauthentification entièrement automatique sur la page quotidienne « Confirmez votre identité ». Stockage local uniquement." />
+    <meta name="twitter:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta name="twitter:image:alt" content="Google Re-auth Helper — ignorez la vérification « Vérifiez que c'est vous » de Google" />
 
     <meta name="theme-color" content="#1a73e8" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -49,19 +55,62 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Google Re-auth Helper",
-        "inLanguage": "fr",
-        "applicationCategory": "BrowserApplication",
-        "operatingSystem": "Brave, Chromium, Chrome",
-        "description": "Remplit automatiquement la page quotidienne de réauthentification « Confirmez votre identité » de Google. Enregistrez votre mot de passe une fois sur votre appareil, la connexion devient entièrement automatique.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "url": "https://ftuyama.github.io/google-reauth-extension/fr/",
-        "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj"
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "Google Re-auth Helper",
+            "inLanguage": "fr",
+            "applicationCategory": "BrowserApplication",
+            "operatingSystem": "Brave, Chromium, Chrome",
+            "description": "Remplit automatiquement la page quotidienne de réauthentification « Confirmez votre identité » de Google. Enregistrez votre mot de passe une fois sur votre appareil, la connexion devient entièrement automatique.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://ftuyama.github.io/google-reauth-extension/fr/",
+            "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj",
+            "softwareVersion": "1.0.0",
+            "image": "https://ftuyama.github.io/google-reauth-extension/og.png",
+            "isAccessibleForFree": true,
+            "author": {
+              "@type": "Person",
+              "name": "Felipe Tuyama",
+              "url": "https://ftuyama.github.io/"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://ftuyama.github.io/google-reauth-extension/fr/#faq",
+            "inLanguage": "fr",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Mon mot de passe Google est-il stocké dans le cloud ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Non. Il est conservé uniquement dans le stockage local de votre navigateur sur cet appareil et ne quitte jamais votre machine."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "L'extension contourne-t-elle l'authentification à deux facteurs ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Non. Les comptes protégés par 2FA demandent toujours le second facteur ; l'extension n'automatise que l'étape du mot de passe."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Google Re-auth Helper est-il gratuit ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Oui. Il est gratuit et open source ; le code est disponible sur GitHub."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
   </head>
@@ -210,6 +259,40 @@
           </div>
         </section>
       </main>
+
+      <section class="info" aria-labelledby="how-title">
+        <div class="info-inner">
+          <h2 id="how-title">Comment ça marche</h2>
+          <ol class="steps">
+            <li>Enregistrez votre mot de passe Google une fois dans le popup de l'extension. Il reste dans le stockage local de ce navigateur.</li>
+            <li>Quand Google affiche la page quotidienne « Vérifiez que c'est vous » sur accounts.google.com, l'extension remplit le mot de passe et l'envoie automatiquement.</li>
+            <li>Votre compte s'ouvre sans rien taper. L'extension ne fonctionne que sur accounts.google.com.</li>
+          </ol>
+
+          <h2 id="privacy-title">Confidentialité et sécurité</h2>
+          <ul class="privacy-list">
+            <li>Fonctionne uniquement sur accounts.google.com, sans accès aux autres sites.</li>
+            <li>Stocke le mot de passe localement dans ce navigateur ; rien n'est envoyé à des serveurs externes.</li>
+            <li>Ne contourne ni la 2FA, ni les codes SMS, ni les clés de sécurité ; seule l'étape du mot de passe est automatisée.</li>
+          </ul>
+
+          <h2 id="faq-title">Questions fréquentes</h2>
+          <div class="faq">
+            <div class="faq-item">
+              <h3>Mon mot de passe Google est-il stocké dans le cloud ?</h3>
+              <p>Non. Il est conservé uniquement dans le stockage local de votre navigateur sur cet appareil et ne quitte jamais votre machine.</p>
+            </div>
+            <div class="faq-item">
+              <h3>L'extension contourne-t-elle l'authentification à deux facteurs ?</h3>
+              <p>Non. Les comptes protégés par 2FA demandent toujours le second facteur ; l'extension n'automatise que l'étape du mot de passe.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Google Re-auth Helper est-il gratuit ?</h3>
+              <p>Oui. Il est gratuit et open source ; le code est disponible sur GitHub.</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <footer class="footer">
         <p>

@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Google Re-auth Helper — 为 Brave 与 Chromium 自动完成每日 Google 登录</title>
-    <meta name="description" content="只需保存一次 Google 密码。Google Re-auth Helper 会自动填写并提交 accounts.google.com 上每日出现的“确认是您本人”验证页面——仅本地存储，支持 Brave 与 Chromium。" />
+    <title>Google Re-auth Helper — Google 自动登录</title>
+    <meta name="description" content="只需保存一次 Google 密码。Re-auth Helper 会在 accounts.google.com 自动填写并提交每日“确认是您本人”验证，仅存储在本地。" />
     <meta name="keywords" content="Google 身份验证, Google 重新验证, Chrome 扩展, Brave 扩展, accounts.google.com, 自动登录, 确认是您本人" />
     <meta name="author" content="Google Re-auth Helper" />
     <meta name="robots" content="index, follow" />
@@ -33,11 +33,17 @@
     <meta property="og:description" content="只需保存一次 Google 密码。在每日出现的“确认是您本人”页面自动完成重新验证。仅本地存储。" />
     <meta property="og:url" content="https://ftuyama.github.io/google-reauth-extension/zh-cn/" />
     <meta property="og:locale" content="zh_CN" />
+    <meta property="og:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Google Re-auth Helper — 跳过 Google 每日“确认是您本人”验证" />
 
     <!-- Twitter -->
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Google Re-auth Helper — 自动完成每日 Google 登录" />
     <meta name="twitter:description" content="只需保存一次 Google 密码。在每日出现的“确认是您本人”页面自动完成重新验证。仅本地存储。" />
+    <meta name="twitter:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta name="twitter:image:alt" content="Google Re-auth Helper — 跳过 Google 每日“确认是您本人”验证" />
 
     <meta name="theme-color" content="#1a73e8" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -49,19 +55,62 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Google Re-auth Helper",
-        "inLanguage": "zh-CN",
-        "applicationCategory": "BrowserApplication",
-        "operatingSystem": "Brave, Chromium, Chrome",
-        "description": "自动处理 Google 每日的“确认是您本人”重新验证页面。只需在本地保存一次密码，此后登录全自动完成。",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "url": "https://ftuyama.github.io/google-reauth-extension/zh-cn/",
-        "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj"
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "Google Re-auth Helper",
+            "inLanguage": "zh-CN",
+            "applicationCategory": "BrowserApplication",
+            "operatingSystem": "Brave, Chromium, Chrome",
+            "description": "自动处理 Google 每日的“确认是您本人”重新验证页面。只需在本地保存一次密码，此后登录全自动完成。",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://ftuyama.github.io/google-reauth-extension/zh-cn/",
+            "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj",
+            "softwareVersion": "1.0.0",
+            "image": "https://ftuyama.github.io/google-reauth-extension/og.png",
+            "isAccessibleForFree": true,
+            "author": {
+              "@type": "Person",
+              "name": "Felipe Tuyama",
+              "url": "https://ftuyama.github.io/"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://ftuyama.github.io/google-reauth-extension/zh-cn/#faq",
+            "inLanguage": "zh-CN",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "我的 Google 密码会存储在云端吗？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "不会。密码仅保存在此设备浏览器的本地存储中，绝不会离开您的设备。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "此扩展会绕过两步验证吗？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "不会。启用 2FA 的账户仍需提供第二因素；扩展仅自动完成密码步骤。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Google Re-auth Helper 免费吗？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "是的。它免费且开源，代码可在 GitHub 上获取。"
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
   </head>
@@ -210,6 +259,40 @@
           </div>
         </section>
       </main>
+
+      <section class="info" aria-labelledby="how-title">
+        <div class="info-inner">
+          <h2 id="how-title">工作原理</h2>
+          <ol class="steps">
+            <li>在扩展弹窗中保存一次 Google 密码。密码仅保存在此浏览器的本地存储中。</li>
+            <li>当 Google 在 accounts.google.com 显示每日“确认是您本人”页面时，扩展会自动填写密码并提交。</li>
+            <li>无需输入即可打开账户。扩展仅在 accounts.google.com 上运行。</li>
+          </ol>
+
+          <h2 id="privacy-title">隐私与安全</h2>
+          <ul class="privacy-list">
+            <li>仅在 accounts.google.com 上运行，无法访问其他网站。</li>
+            <li>密码仅保存在此浏览器的本地存储中，不会发送到外部服务器。</li>
+            <li>不会绕过两步验证、短信验证码或安全密钥，仅自动完成密码步骤。</li>
+          </ul>
+
+          <h2 id="faq-title">常见问题</h2>
+          <div class="faq">
+            <div class="faq-item">
+              <h3>我的 Google 密码会存储在云端吗？</h3>
+              <p>不会。密码仅保存在此设备浏览器的本地存储中，绝不会离开您的设备。</p>
+            </div>
+            <div class="faq-item">
+              <h3>此扩展会绕过两步验证吗？</h3>
+              <p>不会。启用 2FA 的账户仍需提供第二因素；扩展仅自动完成密码步骤。</p>
+            </div>
+            <div class="faq-item">
+              <h3>Google Re-auth Helper 免费吗？</h3>
+              <p>是的。它免费且开源，代码可在 GitHub 上获取。</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <footer class="footer">
         <p>

@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Google Re-auth Helper — Brave・Chromium で毎日の Google ログインを自動化</title>
-    <meta name="description" content="Google のパスワードを一度保存するだけ。Google Re-auth Helper が accounts.google.com の毎日の「本人確認」画面を自動で入力・送信します。データはローカル保存のみ、Brave・Chromium 対応。" />
+    <title>Google Re-auth Helper — Google 自動ログイン</title>
+    <meta name="description" content="Google のパスワードを一度保存するだけ。Re-auth Helper が accounts.google.com の毎日の「本人確認」を自動入力・送信します。ローカル保存のみ。" />
     <meta name="keywords" content="Google 本人確認, Google 再認証, Chrome 拡張機能, Brave 拡張機能, accounts.google.com, 自動ログイン, 本人確認をスキップ" />
     <meta name="author" content="Google Re-auth Helper" />
     <meta name="robots" content="index, follow" />
@@ -33,11 +33,17 @@
     <meta property="og:description" content="Google のパスワードを一度保存するだけ。毎日の「本人確認」画面での再認証を完全自動化。データはローカルのみ。" />
     <meta property="og:url" content="https://ftuyama.github.io/google-reauth-extension/ja/" />
     <meta property="og:locale" content="ja_JP" />
+    <meta property="og:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Google Re-auth Helper — Google の毎日の「本人確認」をスキップ" />
 
     <!-- Twitter -->
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Google Re-auth Helper — 毎日の Google ログインを自動化" />
     <meta name="twitter:description" content="Google のパスワードを一度保存するだけ。毎日の「本人確認」画面での再認証を完全自動化。データはローカルのみ。" />
+    <meta name="twitter:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta name="twitter:image:alt" content="Google Re-auth Helper — Google の毎日の「本人確認」をスキップ" />
 
     <meta name="theme-color" content="#1a73e8" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -49,19 +55,62 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Google Re-auth Helper",
-        "inLanguage": "ja",
-        "applicationCategory": "BrowserApplication",
-        "operatingSystem": "Brave, Chromium, Chrome",
-        "description": "Google の毎日の「本人確認」再認証画面を自動で操作します。パスワードを一度ローカルに保存すれば、以降のログインは完全自動です。",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "url": "https://ftuyama.github.io/google-reauth-extension/ja/",
-        "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj"
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "Google Re-auth Helper",
+            "inLanguage": "ja",
+            "applicationCategory": "BrowserApplication",
+            "operatingSystem": "Brave, Chromium, Chrome",
+            "description": "Google の毎日の「本人確認」再認証画面を自動で操作します。パスワードを一度ローカルに保存すれば、以降のログインは完全自動です。",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://ftuyama.github.io/google-reauth-extension/ja/",
+            "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj",
+            "softwareVersion": "1.0.0",
+            "image": "https://ftuyama.github.io/google-reauth-extension/og.png",
+            "isAccessibleForFree": true,
+            "author": {
+              "@type": "Person",
+              "name": "Felipe Tuyama",
+              "url": "https://ftuyama.github.io/"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://ftuyama.github.io/google-reauth-extension/ja/#faq",
+            "inLanguage": "ja",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Google のパスワードはクラウドに保存されますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "いいえ。この端末のブラウザのローカルストレージにのみ保存され、端末の外に出ることはありません。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "2段階認証を回避できますか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "いいえ。2FA が有効なアカウントでは引き続き第2要素が必要です。拡張機能が自動化するのはパスワード入力だけです。"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Google Re-auth Helper は無料ですか？",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "はい。無料のオープンソースで、コードは GitHub で公開されています。"
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
   </head>
@@ -210,6 +259,40 @@
           </div>
         </section>
       </main>
+
+      <section class="info" aria-labelledby="how-title">
+        <div class="info-inner">
+          <h2 id="how-title">仕組み</h2>
+          <ol class="steps">
+            <li>拡張機能のポップアップで Google のパスワードを一度保存します。パスワードはこのブラウザのローカルストレージに保存されます。</li>
+            <li>Google が accounts.google.com で毎日の「本人確認」ページを表示すると、拡張機能がパスワードを入力して自動的に送信します。</li>
+            <li>入力なしでアカウントが開きます。拡張機能は accounts.google.com でのみ動作します。</li>
+          </ol>
+
+          <h2 id="privacy-title">プライバシーと安全性</h2>
+          <ul class="privacy-list">
+            <li>accounts.google.com でのみ動作し、他のサイトにはアクセスしません。</li>
+            <li>パスワードはこのブラウザのローカルに保存され、外部サーバーには送信されません。</li>
+            <li>2段階認証、SMS コード、セキュリティキーは回避しません。自動化するのはパスワード入力の手順だけです。</li>
+          </ul>
+
+          <h2 id="faq-title">よくある質問</h2>
+          <div class="faq">
+            <div class="faq-item">
+              <h3>Google のパスワードはクラウドに保存されますか？</h3>
+              <p>いいえ。この端末のブラウザのローカルストレージにのみ保存され、端末の外に出ることはありません。</p>
+            </div>
+            <div class="faq-item">
+              <h3>2段階認証を回避できますか？</h3>
+              <p>いいえ。2FA が有効なアカウントでは引き続き第2要素が必要です。拡張機能が自動化するのはパスワード入力だけです。</p>
+            </div>
+            <div class="faq-item">
+              <h3>Google Re-auth Helper は無料ですか？</h3>
+              <p>はい。無料のオープンソースで、コードは GitHub で公開されています。</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <footer class="footer">
         <p>

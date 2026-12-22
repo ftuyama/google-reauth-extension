@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Google Re-auth Helper — Brave और Chromium के लिए रोज़ाना स्वचालित Google साइन-इन</title>
-    <meta name="description" content="अपना Google पासवर्ड एक बार सेव करें। Google Re-auth Helper accounts.google.com पर Google के रोज़ाना आने वाले “पुष्टि करें कि यह आप हैं” पेज को अपने आप भर और सबमिट करता है — डेटा सिर्फ़ लोकल स्टोरेज में, Brave और Chromium।" />
+    <title>Google Re-auth Helper — Google ऑटो साइन-इन</title>
+    <meta name="description" content="Google पासवर्ड एक बार सेव करें। Re-auth Helper accounts.google.com पर रोज़ाना “पुष्टि करें कि यह आप हैं” पेज भरता और भेजता है। केवल लोकल स्टोरेज।" />
     <meta name="keywords" content="Google सत्यापन, Google पुनः प्रमाणीकरण, Chrome एक्सटेंशन, Brave एक्सटेंशन, accounts.google.com, स्वचालित साइन-इन, पुष्टि करें कि यह आप हैं" />
     <meta name="author" content="Google Re-auth Helper" />
     <meta name="robots" content="index, follow" />
@@ -33,11 +33,17 @@
     <meta property="og:description" content="अपना Google पासवर्ड एक बार सेव करें। रोज़ाना आने वाले “पुष्टि करें कि यह आप हैं” पेज पर पूरी तरह स्वचालित पुनः प्रमाणीकरण। डेटा सिर्फ़ लोकल।" />
     <meta property="og:url" content="https://ftuyama.github.io/google-reauth-extension/hi/" />
     <meta property="og:locale" content="hi_IN" />
+    <meta property="og:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Google Re-auth Helper — Google का रोज़ाना “पुष्टि करें कि यह आप हैं” पेज छोड़ें" />
 
     <!-- Twitter -->
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Google Re-auth Helper — रोज़ाना स्वचालित Google साइन-इन" />
     <meta name="twitter:description" content="अपना Google पासवर्ड एक बार सेव करें। रोज़ाना आने वाले “पुष्टि करें कि यह आप हैं” पेज पर पूरी तरह स्वचालित पुनः प्रमाणीकरण। डेटा सिर्फ़ लोकल।" />
+    <meta name="twitter:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta name="twitter:image:alt" content="Google Re-auth Helper — Google का रोज़ाना “पुष्टि करें कि यह आप हैं” पेज छोड़ें" />
 
     <meta name="theme-color" content="#1a73e8" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -49,19 +55,62 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Google Re-auth Helper",
-        "inLanguage": "hi",
-        "applicationCategory": "BrowserApplication",
-        "operatingSystem": "Brave, Chromium, Chrome",
-        "description": "Google के रोज़ाना “पुष्टि करें कि यह आप हैं” पुनः प्रमाणीकरण पेज को अपने आप भरता है। पासवर्ड एक बार लोकल में सेव करें, उसके बाद साइन-इन पूरी तरह स्वचालित।",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "url": "https://ftuyama.github.io/google-reauth-extension/hi/",
-        "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj"
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "Google Re-auth Helper",
+            "inLanguage": "hi",
+            "applicationCategory": "BrowserApplication",
+            "operatingSystem": "Brave, Chromium, Chrome",
+            "description": "Google के रोज़ाना “पुष्टि करें कि यह आप हैं” पुनः प्रमाणीकरण पेज को अपने आप भरता है। पासवर्ड एक बार लोकल में सेव करें, उसके बाद साइन-इन पूरी तरह स्वचालित।",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://ftuyama.github.io/google-reauth-extension/hi/",
+            "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj",
+            "softwareVersion": "1.0.0",
+            "image": "https://ftuyama.github.io/google-reauth-extension/og.png",
+            "isAccessibleForFree": true,
+            "author": {
+              "@type": "Person",
+              "name": "Felipe Tuyama",
+              "url": "https://ftuyama.github.io/"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://ftuyama.github.io/google-reauth-extension/hi/#faq",
+            "inLanguage": "hi",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "क्या मेरा Google पासवर्ड क्लाउड में सेव होता है?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "नहीं। यह केवल आपके डिवाइस पर इसी ब्राउज़र के लोकल स्टोरेज में रहता है और कभी आपकी मशीन से बाहर नहीं जाता।"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "क्या एक्सटेंशन 2FA को बायपास करता है?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "नहीं। 2FA वाले खाते अभी भी दूसरा फैक्टर माँगते हैं; एक्सटेंशन केवल पासवर्ड वाला चरण अपने-आप करता है।"
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "क्या Google Re-auth Helper मुफ़्त है?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "हाँ। यह मुफ़्त और ओपन सोर्स है; कोड GitHub पर उपलब्ध है।"
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
   </head>
@@ -210,6 +259,40 @@
           </div>
         </section>
       </main>
+
+      <section class="info" aria-labelledby="how-title">
+        <div class="info-inner">
+          <h2 id="how-title">यह कैसे काम करता है</h2>
+          <ol class="steps">
+            <li>एक्सटेंशन पॉपअप में अपना Google पासवर्ड एक बार सेव करें। यह इस ब्राउज़र के लोकल स्टोरेज में रहता है।</li>
+            <li>जब Google accounts.google.com पर रोज़ाना “पुष्टि करें कि यह आप हैं” पेज दिखाता है, तब एक्सटेंशन पासवर्ड भरकर उसे अपने-आप सबमिट करता है।</li>
+            <li>आपका खाता बिना टाइप किए खुल जाता है। एक्सटेंशन केवल accounts.google.com पर चलता है।</li>
+          </ol>
+
+          <h2 id="privacy-title">प्राइवेसी और सुरक्षा</h2>
+          <ul class="privacy-list">
+            <li>केवल accounts.google.com पर चलता है — अन्य साइटों तक कोई पहुँच नहीं।</li>
+            <li>पासवर्ड इसी ब्राउज़र में लोकल रूप से सेव होता है; बाहरी सर्वर पर कुछ नहीं भेजा जाता।</li>
+            <li>2FA, SMS कोड या सिक्योरिटी की को बायपास नहीं करता — केवल पासवर्ड वाला चरण अपने-आप होता है।</li>
+          </ul>
+
+          <h2 id="faq-title">अक्सर पूछे जाने वाले सवाल</h2>
+          <div class="faq">
+            <div class="faq-item">
+              <h3>क्या मेरा Google पासवर्ड क्लाउड में सेव होता है?</h3>
+              <p>नहीं। यह केवल आपके डिवाइस पर इसी ब्राउज़र के लोकल स्टोरेज में रहता है और कभी आपकी मशीन से बाहर नहीं जाता।</p>
+            </div>
+            <div class="faq-item">
+              <h3>क्या एक्सटेंशन 2FA को बायपास करता है?</h3>
+              <p>नहीं। 2FA वाले खाते अभी भी दूसरा फैक्टर माँगते हैं; एक्सटेंशन केवल पासवर्ड वाला चरण अपने-आप करता है।</p>
+            </div>
+            <div class="faq-item">
+              <h3>क्या Google Re-auth Helper मुफ़्त है?</h3>
+              <p>हाँ। यह मुफ़्त और ओपन सोर्स है; कोड GitHub पर उपलब्ध है।</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <footer class="footer">
         <p>

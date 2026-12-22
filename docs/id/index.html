@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Google Re-auth Helper — Login Google harian otomatis untuk Brave &amp; Chromium</title>
-    <meta name="description" content="Simpan kata sandi Google sekali. Google Re-auth Helper otomatis mengisi verifikasi harian “Konfirmasikan bahwa ini Anda” di accounts.google.com — hanya penyimpanan lokal, Brave &amp; Chromium." />
+    <title>Google Re-auth Helper — login Google otomatis</title>
+    <meta name="description" content="Simpan kata sandi Google sekali. Re-auth Helper mengisi halaman “Verifikasi bahwa ini Anda” di accounts.google.com otomatis. Hanya penyimpanan lokal." />
     <meta name="keywords" content="verifikasi Google, autentikasi ulang Google, ekstensi Chrome, ekstensi Brave, accounts.google.com, login otomatis, konfirmasikan bahwa ini Anda" />
     <meta name="author" content="Google Re-auth Helper" />
     <meta name="robots" content="index, follow" />
@@ -33,11 +33,17 @@
     <meta property="og:description" content="Simpan kata sandi Google sekali. Autentikasi ulang sepenuhnya otomatis pada halaman harian “Konfirmasikan bahwa ini Anda”. Hanya penyimpanan lokal." />
     <meta property="og:url" content="https://ftuyama.github.io/google-reauth-extension/id/" />
     <meta property="og:locale" content="id_ID" />
+    <meta property="og:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Google Re-auth Helper — lewati halaman verifikasi harian Google “Verifikasi bahwa ini Anda”" />
 
     <!-- Twitter -->
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Google Re-auth Helper — Login Google harian otomatis" />
     <meta name="twitter:description" content="Simpan kata sandi Google sekali. Autentikasi ulang sepenuhnya otomatis pada halaman harian “Konfirmasikan bahwa ini Anda”. Hanya penyimpanan lokal." />
+    <meta name="twitter:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta name="twitter:image:alt" content="Google Re-auth Helper — lewati halaman verifikasi harian Google “Verifikasi bahwa ini Anda”" />
 
     <meta name="theme-color" content="#1a73e8" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -49,19 +55,62 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Google Re-auth Helper",
-        "inLanguage": "id",
-        "applicationCategory": "BrowserApplication",
-        "operatingSystem": "Brave, Chromium, Chrome",
-        "description": "Otomatis mengisi halaman autentikasi ulang harian Google “Konfirmasikan bahwa ini Anda”. Simpan kata sandi sekali secara lokal, lalu login sepenuhnya otomatis.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "url": "https://ftuyama.github.io/google-reauth-extension/id/",
-        "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj"
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "Google Re-auth Helper",
+            "inLanguage": "id",
+            "applicationCategory": "BrowserApplication",
+            "operatingSystem": "Brave, Chromium, Chrome",
+            "description": "Otomatis mengisi halaman autentikasi ulang harian Google “Konfirmasikan bahwa ini Anda”. Simpan kata sandi sekali secara lokal, lalu login sepenuhnya otomatis.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://ftuyama.github.io/google-reauth-extension/id/",
+            "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj",
+            "softwareVersion": "1.0.0",
+            "image": "https://ftuyama.github.io/google-reauth-extension/og.png",
+            "isAccessibleForFree": true,
+            "author": {
+              "@type": "Person",
+              "name": "Felipe Tuyama",
+              "url": "https://ftuyama.github.io/"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://ftuyama.github.io/google-reauth-extension/id/#faq",
+            "inLanguage": "id",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Apakah kata sandi Google saya disimpan di cloud?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tidak. Kata sandi hanya disimpan di penyimpanan lokal browser ini di perangkat Anda dan tidak pernah keluar dari komputer Anda."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Apakah ekstensi melewati autentikasi dua faktor?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tidak. Akun dengan 2FA tetap meminta faktor kedua; ekstensi hanya mengotomatiskan langkah kata sandi."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Apakah Google Re-auth Helper gratis?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ya. Gratis dan open source; kodenya tersedia di GitHub."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
   </head>
@@ -210,6 +259,40 @@
           </div>
         </section>
       </main>
+
+      <section class="info" aria-labelledby="how-title">
+        <div class="info-inner">
+          <h2 id="how-title">Cara kerjanya</h2>
+          <ol class="steps">
+            <li>Simpan kata sandi Google sekali di popup ekstensi. Kata sandi tetap di penyimpanan lokal browser ini.</li>
+            <li>Saat Google menampilkan halaman harian “Verifikasi bahwa ini Anda” di accounts.google.com, ekstensi mengisi kata sandi dan mengirimnya otomatis.</li>
+            <li>Akun Anda terbuka tanpa mengetik. Ekstensi hanya berjalan di accounts.google.com.</li>
+          </ol>
+
+          <h2 id="privacy-title">Privasi dan keamanan</h2>
+          <ul class="privacy-list">
+            <li>Hanya berjalan di accounts.google.com — tidak mengakses situs lain.</li>
+            <li>Menyimpan kata sandi secara lokal di browser ini; tidak ada yang dikirim ke server eksternal.</li>
+            <li>Tidak melewati 2FA, kode SMS, atau kunci keamanan — hanya langkah kata sandi yang diotomatiskan.</li>
+          </ul>
+
+          <h2 id="faq-title">Pertanyaan umum</h2>
+          <div class="faq">
+            <div class="faq-item">
+              <h3>Apakah kata sandi Google saya disimpan di cloud?</h3>
+              <p>Tidak. Kata sandi hanya disimpan di penyimpanan lokal browser ini di perangkat Anda dan tidak pernah keluar dari komputer Anda.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Apakah ekstensi melewati autentikasi dua faktor?</h3>
+              <p>Tidak. Akun dengan 2FA tetap meminta faktor kedua; ekstensi hanya mengotomatiskan langkah kata sandi.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Apakah Google Re-auth Helper gratis?</h3>
+              <p>Ya. Gratis dan open source; kodenya tersedia di GitHub.</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <footer class="footer">
         <p>

@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Google Re-auth Helper — Inicio de sesión diario automático en Google para Brave y Chromium</title>
-    <meta name="description" content="Guarda tu contraseña de Google una vez. Google Re-auth Helper completa automáticamente la verificación diaria “Verifica que eres tú” en accounts.google.com: solo almacenamiento local, Brave y Chromium." />
+    <title>Google Re-auth Helper — inicio de sesión automático</title>
+    <meta name="description" content="Guarda tu contraseña de Google una vez. Re-auth Helper completa la verificación diaria “Verifica que eres tú” en accounts.google.com. Solo almacenamiento local." />
     <meta name="keywords" content="verificación de Google, reautenticación de Google, extensión de Chrome, extensión de Brave, accounts.google.com, inicio de sesión automático, verifica que eres tú" />
     <meta name="author" content="Google Re-auth Helper" />
     <meta name="robots" content="index, follow" />
@@ -33,11 +33,17 @@
     <meta property="og:description" content="Guarda tu contraseña de Google una vez. Reautenticación totalmente automática en la página diaria “Verifica que eres tú”. Solo almacenamiento local." />
     <meta property="og:url" content="https://ftuyama.github.io/google-reauth-extension/es/" />
     <meta property="og:locale" content="es_ES" />
+    <meta property="og:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Google Re-auth Helper — omite la verificación diaria “Verifica que eres tú” de Google" />
 
     <!-- Twitter -->
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Google Re-auth Helper — Inicio de sesión diario automático en Google" />
     <meta name="twitter:description" content="Guarda tu contraseña de Google una vez. Reautenticación totalmente automática en la página diaria “Verifica que eres tú”. Solo almacenamiento local." />
+    <meta name="twitter:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta name="twitter:image:alt" content="Google Re-auth Helper — omite la verificación diaria “Verifica que eres tú” de Google" />
 
     <meta name="theme-color" content="#1a73e8" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -49,19 +55,62 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Google Re-auth Helper",
-        "inLanguage": "es",
-        "applicationCategory": "BrowserApplication",
-        "operatingSystem": "Brave, Chromium, Chrome",
-        "description": "Completa automáticamente la página diaria de reautenticación “Verifica que eres tú” de Google. Guarda tu contraseña una vez en tu dispositivo y el inicio de sesión será totalmente automático.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "url": "https://ftuyama.github.io/google-reauth-extension/es/",
-        "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj"
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "Google Re-auth Helper",
+            "inLanguage": "es",
+            "applicationCategory": "BrowserApplication",
+            "operatingSystem": "Brave, Chromium, Chrome",
+            "description": "Completa automáticamente la página diaria de reautenticación “Verifica que eres tú” de Google. Guarda tu contraseña una vez en tu dispositivo y el inicio de sesión será totalmente automático.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://ftuyama.github.io/google-reauth-extension/es/",
+            "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj",
+            "softwareVersion": "1.0.0",
+            "image": "https://ftuyama.github.io/google-reauth-extension/og.png",
+            "isAccessibleForFree": true,
+            "author": {
+              "@type": "Person",
+              "name": "Felipe Tuyama",
+              "url": "https://ftuyama.github.io/"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://ftuyama.github.io/google-reauth-extension/es/#faq",
+            "inLanguage": "es",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "¿Mi contraseña de Google se guarda en la nube?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Se guarda solo en el almacenamiento local de este navegador, en tu dispositivo, y nunca sale de tu equipo."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿La extensión omite la autenticación en dos factores?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Las cuentas con 2FA siguen pidiendo el segundo factor; la extensión solo automatiza el paso de la contraseña."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "¿Google Re-auth Helper es gratis?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sí. Es gratuito y de código abierto; el código está disponible en GitHub."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
   </head>
@@ -210,6 +259,40 @@
           </div>
         </section>
       </main>
+
+      <section class="info" aria-labelledby="how-title">
+        <div class="info-inner">
+          <h2 id="how-title">Cómo funciona</h2>
+          <ol class="steps">
+            <li>Guarda tu contraseña de Google una vez en el popup de la extensión. Se queda en el almacenamiento local de este navegador.</li>
+            <li>Cuando Google muestra la página diaria “Verifica que eres tú” en accounts.google.com, la extensión rellena la contraseña y la envía automáticamente.</li>
+            <li>Tu cuenta se abre sin escribir nada. La extensión solo funciona en accounts.google.com.</li>
+          </ol>
+
+          <h2 id="privacy-title">Privacidad y seguridad</h2>
+          <ul class="privacy-list">
+            <li>Funciona solo en accounts.google.com, sin acceso a otros sitios.</li>
+            <li>Guarda la contraseña localmente en este navegador; no se envía a servidores externos.</li>
+            <li>No omite la autenticación en dos pasos, códigos SMS ni llaves de seguridad; solo automatiza el paso de la contraseña.</li>
+          </ul>
+
+          <h2 id="faq-title">Preguntas frecuentes</h2>
+          <div class="faq">
+            <div class="faq-item">
+              <h3>¿Mi contraseña de Google se guarda en la nube?</h3>
+              <p>No. Se guarda solo en el almacenamiento local de este navegador, en tu dispositivo, y nunca sale de tu equipo.</p>
+            </div>
+            <div class="faq-item">
+              <h3>¿La extensión omite la autenticación en dos factores?</h3>
+              <p>No. Las cuentas con 2FA siguen pidiendo el segundo factor; la extensión solo automatiza el paso de la contraseña.</p>
+            </div>
+            <div class="faq-item">
+              <h3>¿Google Re-auth Helper es gratis?</h3>
+              <p>Sí. Es gratuito y de código abierto; el código está disponible en GitHub.</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <footer class="footer">
         <p>

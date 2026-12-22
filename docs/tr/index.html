@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Google Re-auth Helper — Brave ve Chromium için otomatik günlük Google girişi</title>
-    <meta name="description" content="Google şifrenizi bir kez kaydedin. Google Re-auth Helper, accounts.google.com üzerindeki günlük “Siz olduğunuzu doğrulayın” sayfasını otomatik olarak doldurup gönderir — yalnızca yerel depolama, Brave ve Chromium." />
+    <title>Google Re-auth Helper — otomatik Google girişi</title>
+    <meta name="description" content="Google parolanızı bir kez kaydedin. Re-auth Helper, accounts.google.com'da günlük “Siz olduğunuzu doğrulayın” sayfasını otomatik doldurur. Yerel depolama." />
     <meta name="keywords" content="Google doğrulama, Google yeniden kimlik doğrulama, Chrome uzantısı, Brave uzantısı, accounts.google.com, otomatik giriş, siz olduğunuzu doğrulayın" />
     <meta name="author" content="Google Re-auth Helper" />
     <meta name="robots" content="index, follow" />
@@ -33,11 +33,17 @@
     <meta property="og:description" content="Google şifrenizi bir kez kaydedin. Günlük “Siz olduğunuzu doğrulayın” sayfasında tamamen otomatik yeniden kimlik doğrulama. Yalnızca yerel depolama." />
     <meta property="og:url" content="https://ftuyama.github.io/google-reauth-extension/tr/" />
     <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Google Re-auth Helper — Google'ın günlük “Siz olduğunuzu doğrulayın” sayfasını atlayın" />
 
     <!-- Twitter -->
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Google Re-auth Helper — otomatik günlük Google girişi" />
     <meta name="twitter:description" content="Google şifrenizi bir kez kaydedin. Günlük “Siz olduğunuzu doğrulayın” sayfasında tamamen otomatik yeniden kimlik doğrulama. Yalnızca yerel depolama." />
+    <meta name="twitter:image" content="https://ftuyama.github.io/google-reauth-extension/og.png" />
+    <meta name="twitter:image:alt" content="Google Re-auth Helper — Google'ın günlük “Siz olduğunuzu doğrulayın” sayfasını atlayın" />
 
     <meta name="theme-color" content="#1a73e8" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -49,19 +55,62 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Google Re-auth Helper",
-        "inLanguage": "tr",
-        "applicationCategory": "BrowserApplication",
-        "operatingSystem": "Brave, Chromium, Chrome",
-        "description": "Google'ın günlük “Siz olduğunuzu doğrulayın” yeniden kimlik doğrulama sayfasını otomatik olarak doldurur. Şifrenizi bir kez yerel olarak kaydedin; giriş tamamen otomatik olsun.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        },
-        "url": "https://ftuyama.github.io/google-reauth-extension/tr/",
-        "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj"
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "Google Re-auth Helper",
+            "inLanguage": "tr",
+            "applicationCategory": "BrowserApplication",
+            "operatingSystem": "Brave, Chromium, Chrome",
+            "description": "Google'ın günlük “Siz olduğunuzu doğrulayın” yeniden kimlik doğrulama sayfasını otomatik olarak doldurur. Şifrenizi bir kez yerel olarak kaydedin; giriş tamamen otomatik olsun.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "url": "https://ftuyama.github.io/google-reauth-extension/tr/",
+            "downloadUrl": "https://chromewebstore.google.com/detail/google-re-auth-helper/pjnhabfidohheomiidminkleemmpdfoj",
+            "softwareVersion": "1.0.0",
+            "image": "https://ftuyama.github.io/google-reauth-extension/og.png",
+            "isAccessibleForFree": true,
+            "author": {
+              "@type": "Person",
+              "name": "Felipe Tuyama",
+              "url": "https://ftuyama.github.io/"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://ftuyama.github.io/google-reauth-extension/tr/#faq",
+            "inLanguage": "tr",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Google parolam bulutta saklanıyor mu?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Hayır. Yalnızca cihazınızdaki bu tarayıcının yerel depolamasında tutulur ve makinenizden asla ayrılmaz."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Eklenti iki faktörlü kimlik doğrulamayı atlatıyor mu?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Hayır. 2FA korumalı hesaplar ikinci faktörü yine ister; eklenti yalnızca parola adımını otomatikleştirir."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Google Re-auth Helper ücretsiz mi?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Evet. Ücretsiz ve açık kaynaktır; kod GitHub'da mevcuttur."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
   </head>
@@ -210,6 +259,40 @@
           </div>
         </section>
       </main>
+
+      <section class="info" aria-labelledby="how-title">
+        <div class="info-inner">
+          <h2 id="how-title">Nasıl çalışır?</h2>
+          <ol class="steps">
+            <li>Google parolanızı eklentinin açılır penceresinde bir kez kaydedin. Parola bu tarayıcının yerel depolamasında kalır.</li>
+            <li>Google, accounts.google.com üzerinde günlük “Siz olduğunuzu doğrulayın” sayfasını gösterdiğinde eklenti parolayı doldurur ve otomatik gönderir.</li>
+            <li>Hesabınız yazmadan açılır. Eklenti yalnızca accounts.google.com üzerinde çalışır.</li>
+          </ol>
+
+          <h2 id="privacy-title">Gizlilik ve güvenlik</h2>
+          <ul class="privacy-list">
+            <li>Yalnızca accounts.google.com üzerinde çalışır — diğer sitelere erişimi yoktur.</li>
+            <li>Parolayı bu tarayıcıda yerel olarak saklar; harici sunuculara hiçbir şey gönderilmez.</li>
+            <li>2FA, SMS kodları veya güvenlik anahtarlarını atlatmaz; yalnızca parola adımı otomatikleştirilir.</li>
+          </ul>
+
+          <h2 id="faq-title">Sık sorulan sorular</h2>
+          <div class="faq">
+            <div class="faq-item">
+              <h3>Google parolam bulutta saklanıyor mu?</h3>
+              <p>Hayır. Yalnızca cihazınızdaki bu tarayıcının yerel depolamasında tutulur ve makinenizden asla ayrılmaz.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Eklenti iki faktörlü kimlik doğrulamayı atlatıyor mu?</h3>
+              <p>Hayır. 2FA korumalı hesaplar ikinci faktörü yine ister; eklenti yalnızca parola adımını otomatikleştirir.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Google Re-auth Helper ücretsiz mi?</h3>
+              <p>Evet. Ücretsiz ve açık kaynaktır; kod GitHub'da mevcuttur.</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <footer class="footer">
         <p>

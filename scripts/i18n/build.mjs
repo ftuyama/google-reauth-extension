@@ -7,9 +7,11 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { GITHUB_URL, LANGS, SITE, STORE_URL, TEXT } from "./translations.mjs";
+import { CONTENT } from "./content.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "../..");
 const DOCS = join(ROOT, "docs");
+const LASTMOD = "2026-12-22";
 
 const escapeHtml = (value) =>
   value
@@ -52,8 +54,10 @@ ${items}
 }
 
 function render(lang) {
-  const raw = TEXT[lang.code];
-  if (!raw) throw new Error(`Missing translation for ${lang.code}`);
+  const base = TEXT[lang.code];
+  const content = CONTENT[lang.code];
+  if (!base || !content) throw new Error(`Missing translation for ${lang.code}`);
+  const raw = { ...base, ...content };
 
   const t = Object.fromEntries(
     Object.entries(raw).map(([key, value]) => [key, escapeHtml(value)]),
@@ -61,19 +65,43 @@ function render(lang) {
   const url = urlFor(lang);
   const asset = assetBase(lang);
   const home = asset || "#";
+  const ogImage = `${SITE}og.png`;
 
+  const faq = [
+    { q: raw.faq1q, a: raw.faq1a },
+    { q: raw.faq2q, a: raw.faq2a },
+    { q: raw.faq3q, a: raw.faq3a },
+  ];
   const jsonLd = JSON.stringify(
     {
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      name: "Google Re-auth Helper",
-      inLanguage: lang.code,
-      applicationCategory: "BrowserApplication",
-      operatingSystem: "Brave, Chromium, Chrome",
-      description: raw.appDescription,
-      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-      url,
-      downloadUrl: STORE_URL,
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          name: "Google Re-auth Helper",
+          inLanguage: lang.code,
+          applicationCategory: "BrowserApplication",
+          operatingSystem: "Brave, Chromium, Chrome",
+          description: raw.appDescription,
+          offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+          url,
+          downloadUrl: STORE_URL,
+          softwareVersion: "1.0.0",
+          image: ogImage,
+          isAccessibleForFree: true,
+          author: { "@type": "Person", name: "Felipe Tuyama", url: "https://ftuyama.github.io/" },
+        },
+        {
+          "@type": "FAQPage",
+          "@id": `${url}#faq`,
+          inLanguage: lang.code,
+          mainEntity: faq.map(({ q, a }) => ({
+            "@type": "Question",
+            name: q,
+            acceptedAnswer: { "@type": "Answer", text: a },
+          })),
+        },
+      ],
     },
     null,
     2,
@@ -102,11 +130,17 @@ ${hreflangTags()}
     <meta property="og:description" content="${t.ogDescription}" />
     <meta property="og:url" content="${url}" />
     <meta property="og:locale" content="${raw.ogLocale}" />
+    <meta property="og:image" content="${ogImage}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="${t.ogImageAlt}" />
 
     <!-- Twitter -->
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="${t.ogTitle}" />
     <meta name="twitter:description" content="${t.ogDescription}" />
+    <meta name="twitter:image" content="${ogImage}" />
+    <meta name="twitter:image:alt" content="${t.ogImageAlt}" />
 
     <meta name="theme-color" content="#1a73e8" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -242,6 +276,40 @@ ${languageMenu(lang, t)}
         </section>
       </main>
 
+      <section class="info" aria-labelledby="how-title">
+        <div class="info-inner">
+          <h2 id="how-title">${t.howTitle}</h2>
+          <ol class="steps">
+            <li>${t.how1}</li>
+            <li>${t.how2}</li>
+            <li>${t.how3}</li>
+          </ol>
+
+          <h2 id="privacy-title">${t.privacyTitle}</h2>
+          <ul class="privacy-list">
+            <li>${t.privacy1}</li>
+            <li>${t.privacy2}</li>
+            <li>${t.privacy3}</li>
+          </ul>
+
+          <h2 id="faq-title">${t.faqTitle}</h2>
+          <div class="faq">
+            <div class="faq-item">
+              <h3>${t.faq1q}</h3>
+              <p>${t.faq1a}</p>
+            </div>
+            <div class="faq-item">
+              <h3>${t.faq2q}</h3>
+              <p>${t.faq2a}</p>
+            </div>
+            <div class="faq-item">
+              <h3>${t.faq3q}</h3>
+              <p>${t.faq3a}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <footer class="footer">
         <p>
           ${t.footerRunsOn} <code>accounts.google.com</code>
@@ -269,6 +337,7 @@ function renderSitemap() {
 
     return `  <url>
     <loc>${urlFor(lang)}</loc>
+    <lastmod>${LASTMOD}</lastmod>
 ${alternates}
     <changefreq>monthly</changefreq>
     <priority>${lang.slug ? "0.9" : "1.0"}</priority>
@@ -278,6 +347,12 @@ ${alternates}
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${entries}
+  <url>
+    <loc>${SITE}privacy.html</loc>
+    <lastmod>${LASTMOD}</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>
 `;
 }
